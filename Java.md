@@ -33,7 +33,7 @@ _**PASO #6:**_
      (dar doble click al instalador)
 
 _**PASO #7:**_
-- Al memento de dar doble click, se nos abrirá ventana tras ventana, en donde tenemos que presionar el botón de "Next >", hasta que se instale correctamente.
+- En el memento de dar doble click, se nos abrirá ventana tras ventana, en donde tenemos que presionar el botón de "Next >", hasta que se instale correctamente.
 
      ![image](https://user-images.githubusercontent.com/111542784/195969647-dbb39749-bb2c-4e66-a92d-dbbd64d8cf0a.png)
      
