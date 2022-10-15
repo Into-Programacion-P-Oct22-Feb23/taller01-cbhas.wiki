@@ -21,7 +21,7 @@ _**PASO #4:**_
      ![image](https://user-images.githubusercontent.com/111542784/195969046-35c352f2-d414-4779-a31e-849a911bff52.png)
 
 _**PASO #5:**_
-- Cuando hayamos seleccionado la versión y el sistema operativo correctamente, debemos dar click al instalador y automáticamente se instalará la aplicación. 
+- Una vez hayamos seleccionado la versión y el sistema operativo correctamente, debemos dar click al instalador y automáticamente se instalará la aplicación. 
 
      ![image](https://user-images.githubusercontent.com/111542784/195997870-67d5deea-ac9d-4dc8-b92d-c371bacd1849.png)
 
