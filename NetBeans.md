@@ -28,8 +28,7 @@ _**PASO #5:**_
 _**PASO #6:**_
 - Cuando la descarga de la aplicación haya llegado a su fin, debemos dar doble click en el archivo del programa.
 
-     ![image](https://user-images.githubusercontent.com/111542784/195995868-241ba70b-d976-4f5a-b93a-77ba8dceca6a.png)     
-     (dar doble click al instalador)
+     ![image](https://user-images.githubusercontent.com/111542784/195995868-241ba70b-d976-4f5a-b93a-77ba8dceca6a.png)
 
 _**PASO #7:**_
 - En el momento de dar doble click al archivo, se nos abrirá una ventana, en donde habrá que esperar hasta que se instale correctamente.
