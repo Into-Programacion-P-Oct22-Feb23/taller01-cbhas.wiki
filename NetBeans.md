@@ -55,4 +55,4 @@ _**PASO #8:**_
 
      ![image](https://user-images.githubusercontent.com/111542784/195997645-a69f4a39-9e40-431b-81d1-b1d9ac852092.png)
 
-- Y así es como tendrías correctamente instaldo Oracle Java
+- Y así es como tendrías correctamente instaldo Apache NetBeans.
