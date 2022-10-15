@@ -29,10 +29,10 @@ _**PASO #6:**_
 - Cuando la descarga de la aplicación llego a su fin, debemos dar click para seguir con la instalación del programa como tal.
 
      ![image](https://user-images.githubusercontent.com/111542784/195969313-766f3c80-b609-4b0a-8554-7eb1b9a4ebee.png)
-     (dar doble click)
+     (dar doble click al instalador)
 
 _**PASO #7:**_
-- Al rato de dar doble click, se nos abrirá ventana tras ventana, en donde tenemos que presionar el botón de "Next >", hasta que se instale correctamente.
+- Al memento de dar doble click, se nos abrirá ventana tras ventana, en donde tenemos que presionar el botón de "Next >", hasta que se instale correctamente.
 
      ![image](https://user-images.githubusercontent.com/111542784/195969647-dbb39749-bb2c-4e66-a92d-dbbd64d8cf0a.png)
      
