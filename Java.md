@@ -23,12 +23,13 @@ _**PASO #4:**_
 _**PASO #5:**_
 - Cuando hayamos seleccionado la versión y el sistema operativo correctamente, debemos dar click al instalador y automáticamente se instalará la aplicación. 
 
-     ![image](https://user-images.githubusercontent.com/111542784/195969231-6435da65-5055-4d96-b777-6ac57063014b.png)
+     ![image](https://user-images.githubusercontent.com/111542784/195997870-67d5deea-ac9d-4dc8-b92d-c371bacd1849.png)
 
 _**PASO #6:**_
 - Cuando la descarga de la aplicación llego a su fin, debemos dar click para seguir con la instalación del programa como tal.
 
      ![image](https://user-images.githubusercontent.com/111542784/195969313-766f3c80-b609-4b0a-8554-7eb1b9a4ebee.png)
+
      (dar doble click al instalador)
 
 _**PASO #7:**_
