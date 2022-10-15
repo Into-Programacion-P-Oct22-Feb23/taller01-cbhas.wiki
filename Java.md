@@ -46,17 +46,4 @@ _**PASO #8:**_
 
      ![image](https://user-images.githubusercontent.com/111542784/195969812-a4f9d6af-496d-4b07-a2e6-3df4b252a3a1.png)
 
-- Y así es como tendrías correctamente instaldo Oracle Java
-
-
-
-
-
-     
-
-
-
-
-
-
-
+- Y así es como tendrías correctamente instaldo Oracle Java.
