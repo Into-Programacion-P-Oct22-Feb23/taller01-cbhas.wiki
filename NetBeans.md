@@ -32,7 +32,7 @@ _**PASO #6:**_
      (dar doble click al instalador)
 
 _**PASO #7:**_
-- Al momento de dar doble click al instalador, se nos abrirá una ventana, en donde habrá que esperar hasta que se instale correctamente.
+- An el momento de dar doble click al instalador, se nos abrirá una ventana, en donde habrá que esperar hasta que se instale correctamente.
 
      ![image](https://user-images.githubusercontent.com/111542784/195996740-3cdd0710-7422-44ed-bdaa-aa70ac0ab568.png)
 
