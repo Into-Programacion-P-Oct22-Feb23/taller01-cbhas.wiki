@@ -37,8 +37,8 @@ _**PASO #7:**_
     ![image](https://user-images.githubusercontent.com/111542784/196016737-f4b03c40-6076-4ef2-9c72-c4275045d09e.png)
 
 _**PASO #8:**_
-- Cuando se haya completado la barra al 100&, nos mostrará que se ha instalado correctamente la aplicación.
+- Cuando se haya completado la barra al 100%, nos mostrará que se ha instalado correctamente la aplicación.
 
      ![image](https://user-images.githubusercontent.com/111542784/196016861-cd04db0e-06e4-444c-91f2-806628602686.png)
 
-**Y así es como tendrías correctamente instaldo Apache NetBeans en tu PC.**
+**Y así es como tendrías correctamente instaldo Python en tu PC.**
