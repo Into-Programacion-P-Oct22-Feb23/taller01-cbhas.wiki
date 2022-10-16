@@ -50,7 +50,7 @@ _**PASO #7:**_
      ![image](https://user-images.githubusercontent.com/111542784/195997619-4ae5dd92-ea72-455f-98ef-511b02b4f420.png)
 
 _**PASO #8:**_
-- Cuando se haya completado la barra al 100&, nos mostrará que se ha instalado correctamente la aplicación.
+- Cuando se haya completado la barra al 100%, nos mostrará que se ha instalado correctamente la aplicación.
 
      ![image](https://user-images.githubusercontent.com/111542784/195997645-a69f4a39-9e40-431b-81d1-b1d9ac852092.png)
 
