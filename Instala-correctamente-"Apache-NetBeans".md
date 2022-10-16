@@ -2,7 +2,7 @@
 ***
 _**PASO #1:**_
 - Abre tu navegador favorito.
-
+          
      ![image](https://user-images.githubusercontent.com/111542784/195968518-5669796b-3a79-436a-a390-26135cf37864.png)
 
 _**PASO #2:**_
