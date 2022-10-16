@@ -22,37 +22,23 @@ _**PASO #4:**_
 
 _**PASO #5:**_
 - Una vez hayamos seleccionado el sistema operativo y la versión correctamente, debemos deslizar hasta abajo hasta encontrar los instaladores.
- - Antes de instalar la aplicación tenemos que saber que sistema operativo tiene nuestra PC y en caso de que no sepas que sistema operativo tienes te dejo el sigiente clip en donde te explica como identificar el sistema operativo: https://youtube.com/clip/Ugkx36EbBX1O0O54ODKtz6lVl1ZOQ_0Qb4eS  
+  * Antes de instalar la aplicación tenemos que saber que sistema operativo tiene nuestra PC y en caso de que no sepas que sistema operativo tienes te dejo el sigiente clip en donde te explica como identificar el sistema operativo: https://youtube.com/clip/Ugkx36EbBX1O0O54ODKtz6lVl1ZOQ_0Qb4eS  
 
-     ![image](https://user-images.githubusercontent.com/111542784/195995664-f639d26c-741a-4c48-9ed5-6d8b264b589a.png)
+     ![image](https://user-images.githubusercontent.com/111542784/196016595-41348146-bb58-4d7c-b018-fd5b1c818051.png)
 
 _**PASO #6:**_
 - Cuando la descarga de la aplicación haya llegado a su fin, debemos dar doble click en el archivo del programa.
 
-     ![image](https://user-images.githubusercontent.com/111542784/195995868-241ba70b-d976-4f5a-b93a-77ba8dceca6a.png)
+     ![image](https://user-images.githubusercontent.com/111542784/196016613-15af6079-72e5-4eeb-96d0-4b0ac63cb2ed.png)
 
 _**PASO #7:**_
-- En el momento de dar doble click al archivo, se nos abrirá una ventana, en donde habrá que esperar hasta que se instale correctamente.
+- Se nos abrirá una ventana, en donde habrá que marcar las dos casillas y darle al botón "Install Now".
 
-     ![image](https://user-images.githubusercontent.com/111542784/195996740-3cdd0710-7422-44ed-bdaa-aa70ac0ab568.png)
-
-- Cuando la barra de instalación haya completado el 100%, nos mostrará una ventana en donde tenemos que presionar el botón "Next >"
-     
-     ![image](https://user-images.githubusercontent.com/111542784/195996833-c9772c3f-74ec-4edc-840c-25327a55ba4a.png)
-
-- A continuación, nos mostrará otra ventana en la cual habrá que leer y aceptar los términos y darle nuevamente al botón de "Next >".
-
-     ![image](https://user-images.githubusercontent.com/111542784/195996913-3ba2413b-986e-4796-a498-7300fd4f5f6f.png)
-
-- Saldrá una nueva ventana, en donde tenemos que desmarcar la casilla y darle al botón "Install", para que continúe con la instalación del programa.
-
-     ![image](https://user-images.githubusercontent.com/111542784/195997504-f3d72e82-454d-49eb-bd6d-00d13911bb29.png)
-     
-     ![image](https://user-images.githubusercontent.com/111542784/195997619-4ae5dd92-ea72-455f-98ef-511b02b4f420.png)
+    ![image](https://user-images.githubusercontent.com/111542784/196016737-f4b03c40-6076-4ef2-9c72-c4275045d09e.png)
 
 _**PASO #8:**_
 - Cuando se haya completado la barra al 100&, nos mostrará que se ha instalado correctamente la aplicación.
 
-     ![image](https://user-images.githubusercontent.com/111542784/195997645-a69f4a39-9e40-431b-81d1-b1d9ac852092.png)
+     ![image](https://user-images.githubusercontent.com/111542784/196016861-cd04db0e-06e4-444c-91f2-806628602686.png)
 
 **Y así es como tendrías correctamente instaldo Apache NetBeans en tu PC.**
