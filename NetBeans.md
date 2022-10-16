@@ -11,7 +11,7 @@ _**PASO #2:**_
      ![image](https://user-images.githubusercontent.com/111542784/195995070-f2a38e1a-a7b9-4092-a9ca-a9f3dce48d66.png)
 
 _**PASO #3:**_
-- Al estar en la página de Apache NetBeans, lo que debemos hacer antes de descargar la aplicación es seleccionar correctamente la versión que queremos tener en nuestra PC, seguido de eso le damos al botónn de "Donwload". (Lo recomendable es instalar Apache NetBeans 15)
+- Al estar en la página de Apache NetBeans, lo que debemos hacer antes de descargar la aplicación es seleccionar correctamente la versión que queremos tener en nuestra PC, seguido de eso le damos al botón de "Donwload". (Lo recomendable es instalar Apache NetBeans 15)
 
      ![image](https://user-images.githubusercontent.com/111542784/195995424-ba71ec55-0ef1-4e76-9e8b-e6c1d44e2566.png)
 
