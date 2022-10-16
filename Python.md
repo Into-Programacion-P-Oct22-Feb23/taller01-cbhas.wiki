@@ -22,7 +22,7 @@ _**PASO #4:**_
 
 _**PASO #5:**_
 - Una vez hayamos seleccionado el sistema operativo y la versión correctamente, debemos deslizar hasta abajo para así encontrar los instaladores.
-  * Antes de instalar la aplicación tenemos que saber que sistema operativo tiene nuestra PC y en caso de que no sepas que sistema operativo tienes te dejo el sigiente clip en donde te explica como identificar el sistema operativo: https://youtube.com/clip/Ugkx36EbBX1O0O54ODKtz6lVl1ZOQ_0Qb4eS  
+  * Antes de instalar la aplicación tenemos que conocer el sistema operativo que tiene nuestra PC y para saber eso te dejo el siguiente clip: https://youtube.com/clip/Ugkx36EbBX1O0O54ODKtz6lVl1ZOQ_0Qb4eS  
 
      ![image](https://user-images.githubusercontent.com/111542784/196016595-41348146-bb58-4d7c-b018-fd5b1c818051.png)
 
